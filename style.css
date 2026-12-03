@@ -319,6 +319,18 @@ figure {
   border-radius: 6px;
 }
 
+.card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #0E1117;
+  border-radius: 6px;
+}
+
+#projeto-edicao {
+  grid-column: 2;
+}
+
 .meta-ensaio {
   font-size: 0.85rem;
   color: #2B3E5E;
@@ -565,6 +577,10 @@ footer a {
 
   .projetos {
     grid-template-columns: 1fr;
+  }
+
+  #projeto-edicao {
+    grid-column: auto;
   }
 
   .voltar-topo {
